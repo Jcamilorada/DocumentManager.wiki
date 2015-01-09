@@ -51,4 +51,21 @@ How to create the project on IntelliJ IDEA
         b. Choose maven as project type.
         c. Enabled automatically download sources and documentation (Is really useful).
     2. To run/debug the project run Application on configuration package.
+
+Setting the Copyright notice on IntelliJ IDEA
+---------------------------------------------
+Go to File > Settings. Then Go to Editor > Copyright > Copyright Profiles
+Here you need to click the + button and create a new Profile, name it "GNU GPL v3" (without the marks) now, add the following text on the Copyright text field box:
+
+    $file.fileName is part of Document Manager (c) $today.year.
     
+    Document Manager is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+    
+    Document Manager is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+Finally, go to Copyright, and select the GNU GPL v3 on the "Default Project Copyright" dropdown.

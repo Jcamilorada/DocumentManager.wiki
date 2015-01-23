@@ -9,6 +9,12 @@ For testing porpose the is cloud mongo service at https://mongolab.com/.
 **Password:** dev_1
 
 
+### Access Mongo Db cloud DV
+
+You can use any Mongo managment tool. We recomend RoboMongo http://robomongo.org/.
+
+
+
 ### Cloud service account information.
 **Account Name:** DocumentManager
 
